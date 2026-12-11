@@ -1,0 +1,97 @@
+[
+ {
+  "id": 101,
+  "slug": "hello-world",
+  "status": "publish",
+  "link": "https://wordpress.example.com/blog/hello-world/",
+  "date_gmt": "2026-11-02T14:00:00",
+  "modified_gmt": "2026-11-02T14:00:00",
+  "title": {
+   "rendered": "Hello world: why we&#8217;re writing"
+  },
+  "content": {
+   "rendered": "<p>Our first post. Every post here is written in WordPress and published to this site in a minute or two.</p><h2>What to expect</h2><p>Practical guides, real numbers, and project stories.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Our first post, and what to expect from this blog. [&hellip;]</p>",
+   "protected": false
+  },
+  "parent": 0,
+  "menu_order": 0,
+  "_embedded": {
+   "author": [
+    {
+     "name": "Sam"
+    }
+   ],
+   "wp:featuredmedia": [
+    {
+     "source_url": "/sample/photo.svg",
+     "alt_text": "A sample photo",
+     "media_details": {
+      "width": 1200,
+      "height": 800
+     }
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 3,
+      "name": "Guides",
+      "slug": "guides",
+      "taxonomy": "category"
+     }
+    ],
+    [
+     {
+      "id": 7,
+      "name": "Cost &amp; time",
+      "slug": "cost-time",
+      "taxonomy": "post_tag"
+     }
+    ]
+   ]
+  }
+ },
+ {
+  "id": 102,
+  "slug": "estimating-guide",
+  "status": "publish",
+  "link": "https://wordpress.example.com/blog/estimating-guide/",
+  "date_gmt": "2026-11-18T10:00:00",
+  "modified_gmt": "2026-11-25T08:00:00",
+  "title": {
+   "rendered": "How to estimate a job in five minutes"
+  },
+  "content": {
+   "rendered": "<p>A short guide with a worked example.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "parent": 0,
+  "menu_order": 0,
+  "_embedded": {
+   "author": [
+    {
+     "name": "Sam"
+    }
+   ],
+   "wp:term": [
+    [
+     {
+      "id": 3,
+      "name": "Guides",
+      "slug": "guides",
+      "taxonomy": "category"
+     }
+    ],
+    []
+   ]
+  }
+ }
+]

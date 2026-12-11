@@ -1,0 +1,140 @@
+[
+ {
+  "id": 2,
+  "slug": "home",
+  "status": "publish",
+  "link": "https://wordpress.example.com/",
+  "date_gmt": "2026-11-02T14:00:00",
+  "modified_gmt": "2026-11-20T09:30:00",
+  "title": {
+   "rendered": "Home"
+  },
+  "content": {
+   "rendered": "<p>Welcome. This text comes from the WordPress page set as the home page.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "parent": 0,
+  "menu_order": 0
+ },
+ {
+  "id": 10,
+  "slug": "about",
+  "status": "publish",
+  "link": "https://wordpress.example.com/about/",
+  "date_gmt": "2026-11-02T14:00:00",
+  "modified_gmt": "2026-11-20T09:30:00",
+  "title": {
+   "rendered": "About us"
+  },
+  "content": {
+   "rendered": "<h2>Who we are</h2><p>We make things that save builders time. This page is plain WordPress content, rendered by Next.js.</p><p>Read <a href=\"https://wordpress.example.com/blog/hello-world/\">our first post</a>, see <a href=\"https://wordpress.example.com/product/starter-kit/\">the starter kit</a>, or <a href=\"https://wordpress.example.com/my-account/\">sign in</a>.</p><figure class=\"wp-block-image\"><img src=\"/sample/photo.svg\" alt=\"A sample photo\" width=\"1200\" height=\"800\"/></figure>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Who we are and why we started.</p>",
+   "protected": false
+  },
+  "parent": 0,
+  "menu_order": 1,
+  "_embedded": {
+   "wp:featuredmedia": [
+    {
+     "source_url": "/sample/photo.svg",
+     "alt_text": "A sample photo",
+     "media_details": {
+      "width": 1200,
+      "height": 800
+     }
+    }
+   ]
+  }
+ },
+ {
+  "id": 11,
+  "slug": "team",
+  "status": "publish",
+  "link": "https://wordpress.example.com/about/team/",
+  "date_gmt": "2026-11-02T14:00:00",
+  "modified_gmt": "2026-11-20T09:30:00",
+  "title": {
+   "rendered": "Our team"
+  },
+  "content": {
+   "rendered": "<p>A child page, served at its WordPress path.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "parent": 10,
+  "menu_order": 0
+ },
+ {
+  "id": 12,
+  "slug": "contact",
+  "status": "publish",
+  "link": "https://wordpress.example.com/contact/",
+  "date_gmt": "2026-11-02T14:00:00",
+  "modified_gmt": "2026-11-20T09:30:00",
+  "title": {
+   "rendered": "Contact"
+  },
+  "content": {
+   "rendered": "<p>Questions, quotes or support: we answer within one business day.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "parent": 0,
+  "menu_order": 2
+ },
+ {
+  "id": 13,
+  "slug": "blog",
+  "status": "publish",
+  "link": "https://wordpress.example.com/blog/",
+  "date_gmt": "2026-11-02T14:00:00",
+  "modified_gmt": "2026-11-20T09:30:00",
+  "title": {
+   "rendered": "Blog"
+  },
+  "content": {
+   "rendered": "<p>Notes from the field.</p>",
+   "protected": false
+  },
+  "excerpt": {
+   "rendered": "<p>Notes from the field: guides, projects and news.</p>",
+   "protected": false
+  },
+  "parent": 0,
+  "menu_order": 3
+ },
+ {
+  "id": 14,
+  "slug": "secret",
+  "status": "publish",
+  "link": "https://wordpress.example.com/secret/",
+  "date_gmt": "2026-11-02T14:00:00",
+  "modified_gmt": "2026-11-20T09:30:00",
+  "title": {
+   "rendered": "Members only"
+  },
+  "content": {
+   "rendered": "",
+   "protected": true
+  },
+  "excerpt": {
+   "rendered": "",
+   "protected": false
+  },
+  "parent": 0,
+  "menu_order": 4
+ }
+]

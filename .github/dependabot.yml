@@ -1,0 +1,16 @@
+# Weekly update PRs for npm packages and the pinned GitHub Actions.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      next:
+        patterns: [ "next", "eslint-config-next", "react", "react-dom", "@types/react*" ]
+      cloudflare:
+        patterns: [ "@opennextjs/cloudflare", "wrangler" ]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly

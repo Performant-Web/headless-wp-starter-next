@@ -1,0 +1,26 @@
+// Cloudflare Workers settings, for local preview (`npm run preview`) and for
+// Workers Builds, which deploys on every push to main (docs/DEPLOY.md).
+// `name` must match the Worker you create in Cloudflare.
+//
+// Branches other than main get their own Preview URL. Workers Builds sets
+// WORKERS_CI_BRANCH, so those builds are preview builds (lib/env.ts): noindex
+// everywhere. Settings and secrets (WP_URL, PREVIEW_SECRET…) are set in the
+// Cloudflare dashboard, never here: keep_vars stops a deploy removing them.
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "headless-wp-starter-next", // TODO: your Worker's name
+	"main": ".open-next/worker.js",
+	"compatibility_date": "2026-12-01",
+	"compatibility_flags": [ "nodejs_compat", "global_fetch_strictly_public" ],
+	"assets": {
+		"directory": ".open-next/assets",
+		"html_handling": "drop-trailing-slash",
+		"binding": "ASSETS"
+	},
+	"keep_vars": true,
+	"workers_dev": false,
+	"preview_urls": true,
+	"previews": {},
+	// Fills OpenNext's static-assets cache before any upload (scripts/populate-static-cache.mjs).
+	"build": { "command": "node scripts/populate-static-cache.mjs" }
+}

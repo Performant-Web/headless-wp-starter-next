@@ -1,0 +1,94 @@
+[
+ {
+  "id": 201,
+  "name": "Starter kit",
+  "slug": "starter-kit",
+  "permalink": "https://wordpress.example.com/product/starter-kit/",
+  "sku": "SK-001",
+  "short_description": "<p>Everything for a first project.</p>",
+  "description": "<p>Everything for a first project. See the <a href=\"https://wordpress.example.com/about/\">about page</a>.</p><ul><li>10 blocks</li><li>Install guide</li></ul>",
+  "on_sale": true,
+  "is_in_stock": true,
+  "is_purchasable": true,
+  "prices": {
+   "price": "12999",
+   "regular_price": "14999",
+   "sale_price": "12999",
+   "currency_code": "CAD",
+   "currency_symbol": "$",
+   "currency_minor_unit": 2,
+   "currency_decimal_separator": ".",
+   "currency_thousand_separator": ",",
+   "currency_prefix": "$",
+   "currency_suffix": ""
+  },
+  "images": [
+   {
+    "id": 1201,
+    "src": "/sample/product.svg",
+    "thumbnail": "/sample/product.svg",
+    "name": "Starter kit",
+    "alt": "Starter kit on a white background"
+   }
+  ],
+  "categories": [
+   {
+    "id": 15,
+    "name": "Kits",
+    "slug": "kits",
+    "link": "https://wordpress.example.com/product-category/kits/"
+   }
+  ],
+  "add_to_cart": {
+   "text": "Add to cart",
+   "url": "/wp-json/wc/store/v1/products?add-to-cart=201"
+  },
+  "type": "simple"
+ },
+ {
+  "id": 202,
+  "name": "Pro bundle",
+  "slug": "pro-bundle",
+  "permalink": "https://wordpress.example.com/product/pro-bundle/",
+  "sku": "PB-010",
+  "short_description": "<p>For busy crews.</p>",
+  "description": "<p>For crews doing three or more jobs a year.</p>",
+  "on_sale": false,
+  "is_in_stock": false,
+  "is_purchasable": true,
+  "prices": {
+   "price": "149900",
+   "regular_price": "149900",
+   "sale_price": "149900",
+   "currency_code": "CAD",
+   "currency_symbol": "$",
+   "currency_minor_unit": 2,
+   "currency_decimal_separator": ".",
+   "currency_thousand_separator": ",",
+   "currency_prefix": "$",
+   "currency_suffix": ""
+  },
+  "images": [
+   {
+    "id": 1202,
+    "src": "/sample/product.svg",
+    "thumbnail": "/sample/product.svg",
+    "name": "Pro bundle",
+    "alt": "Pro bundle on a white background"
+   }
+  ],
+  "categories": [
+   {
+    "id": 15,
+    "name": "Kits",
+    "slug": "kits",
+    "link": "https://wordpress.example.com/product-category/kits/"
+   }
+  ],
+  "add_to_cart": {
+   "text": "Add to cart",
+   "url": "/wp-json/wc/store/v1/products?add-to-cart=202"
+  },
+  "type": "simple"
+ }
+]
