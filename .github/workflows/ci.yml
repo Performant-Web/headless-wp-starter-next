@@ -1,0 +1,59 @@
+name: ci
+
+# Every pull request and every push to main: lint, typecheck, unit tests, a
+# build from the sample WordPress content (tests/fixtures/wp, so CI needs no
+# WordPress), checks on the built site, then the same site built for Cloudflare
+# Workers and served locally in workerd, as production runs it. No deploy:
+# Cloudflare Workers Builds deploys main (docs/DEPLOY.md).
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+  WRANGLER_SEND_METRICS: "false"
+  WP_FIXTURES: tests/fixtures/wp
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm test
+      - name: Build from the sample content
+        run: npm run build
+      - name: Checks on the built site
+        run: npm run test:build
+      - name: Workers build (OpenNext), served in workerd
+        run: |
+          npx --no-install opennextjs-cloudflare build
+          npx --no-install opennextjs-cloudflare preview --port 8787 > preview.log 2>&1 &
+          for _ in $(seq 1 60); do curl -sf -o /dev/null http://localhost:8787/ && break; sleep 1; done
+          for path in / /about /blog/hello-world /shop /product/starter-kit /sitemap.xml /llms.txt /og/home.png; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "http://localhost:8787$path")
+            echo "$path $code"
+            [ "$code" = "200" ] || exit 1
+          done
+          [ "$(curl -s -o /dev/null -w '%{http_code}' http://localhost:8787/no-such-page)" = "404" ]
+      - name: Worker log
+        if: failure()
+        run: cat preview.log || true

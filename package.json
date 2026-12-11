@@ -1,0 +1,36 @@
+{
+	"name": "headless-wp-starter-next",
+	"private": true,
+	"description": "A headless WordPress and WooCommerce starter for Next.js on Cloudflare Workers.",
+	"type": "module",
+	"engines": {
+		"node": ">=22"
+	},
+	"scripts": {
+		"dev": "next dev",
+		"dev:demo": "WP_FIXTURES=tests/fixtures/wp next dev",
+		"build": "next build",
+		"build:demo": "WP_FIXTURES=tests/fixtures/wp next build",
+		"start": "next start",
+		"lint": "eslint .",
+		"typecheck": "tsc --noEmit",
+		"test": "node --test 'tests/*.test.mjs'",
+		"preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
+		"test:build": "node --test 'tests/build/*.test.mjs'"
+	},
+	"dependencies": {
+		"next": "16.5.1",
+		"react": "19.3.1",
+		"react-dom": "19.3.1"
+	},
+	"devDependencies": {
+		"@opennextjs/cloudflare": "1.20.20",
+		"@types/node": "22.20.7",
+		"@types/react": "19.3.3",
+		"@types/react-dom": "19.3.0",
+		"eslint": "10.16.0",
+		"eslint-config-next": "16.5.1",
+		"typescript": "6.0.3",
+		"wrangler": "4.172.1"
+	}
+}
