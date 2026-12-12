@@ -10,6 +10,10 @@ updates:
         patterns: [ "next", "eslint-config-next", "react", "react-dom", "@types/react*" ]
       cloudflare:
         patterns: [ "@opennextjs/cloudflare", "wrangler" ]
+    ignore:
+      # We run Node 22 (CI, and engines in package.json): @types/node majors must match the runtime, not the latest Node.
+      - dependency-name: "@types/node"
+        update-types: [ "version-update:semver-major" ]
   - package-ecosystem: github-actions
     directory: /
     schedule:
