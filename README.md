@@ -86,4 +86,4 @@ tests/                 unit tests, sample WordPress responses, checks on the bui
 
 ## Licence
 
-Not chosen yet: the repository is private for now. `wordpress/headless-bridge.php` is GPL-2.0-or-later, as WordPress plugins are. Bundled fonts are under the SIL Open Font License (`app/fonts/*.OFL.txt`).
+Not chosen yet for the Next.js code: the repository is public as a template while the owner picks a licence (MIT is the likely choice, as for `sitesignals`). Until a `LICENSE` file exists, the code is all-rights-reserved by default; ask before reusing it beyond GitHub's template feature. `wordpress/headless-bridge.php` is GPL-2.0-or-later, as WordPress plugins are. Bundled fonts are under the SIL Open Font License (`app/fonts/*.OFL.txt`).
